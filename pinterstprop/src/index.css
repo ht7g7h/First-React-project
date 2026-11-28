@@ -1,0 +1,113 @@
+
+.middle {
+  margin-left: 235px;
+  width: calc(100% - 235px);
+  min-width: 0;
+  padding: 25px 15px;
+}
+
+.feed-heading {
+  padding: 5px 10px 20px;
+}
+
+.feed-heading h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.feed-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.container {
+  columns: 5;
+  column-gap: 16px;
+  width: 100%;
+}
+
+.card {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 20px;
+  break-inside: avoid;
+  cursor: pointer;
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 17px;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+  border-radius: 17px;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  filter: brightness(0.85);
+}
+
+.save-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #e60023;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.card:hover .save-btn {
+  opacity: 1;
+}
+
+.card h3 {
+  font-size: 14px;
+  padding: 9px 3px;
+}
+
+/* RESPONSIVE GRID */
+
+@media (max-width: 1300px) {
+  .container {
+    columns: 4;
+  }
+}
+
+@media (max-width: 1000px) {
+  .middle {
+    margin-left: 235px;
+    width: calc(100% - 235px);
+  }
+
+  .container {
+    columns: 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .middle {
+    margin-left: 65px;
+    width: calc(100% - 65px);
+    padding: 15px 8px;
+  }
+
+  .container {
+    columns: 2;
+    column-gap: 10px;
+  }
+
+  .feed-heading h2 {
+    font-size: 20px;
+  }
+}
